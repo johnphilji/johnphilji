@@ -14,7 +14,7 @@
 
 I'm a third-year computer engineering student at Fr. Conceicao Rodrigues College of Engineering, Mumbai, and captain of the CRCE Rocket Team. I like hackathons because they force a decision: what is the smallest thing that would really help someone?
 
-## The one I'm proudest of
+## Start here
 
 <a href="https://wispr-flow-hackathon.vercel.app"><img src="assets/projects/asha-saathi.webp" width="100%" alt="ASHA Saathi. She talks. The form fills itself. Health workers say a home visit once, in Hindi, Hinglish, English or Marathi. It works offline, and every value shows the words it came from."></a>
 
@@ -60,7 +60,7 @@ Monday is C, Sunday is B, and busier days play louder. It redraws itself every d
 
 - **2026** · Published *A Review and Conceptual Architecture for Responsible Artificial Intelligence* in IJERT
 - **April 2026** · 5th at SunHacks 2K26, a national agentic AI hackathon in Nashik
-- **Before all this** · All eight grades of Keyboard, Trinity College London
+- **Music** · All eight grades of Keyboard, Trinity College London
 
 **I work with** Python, TypeScript, JavaScript, C++, Dart and SQL · React, Next.js, Node.js, FastAPI and Flutter · LangChain, RAG, Gemini and scikit-learn · PostgreSQL, Supabase and Firebase · ESP32
 
