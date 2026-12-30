@@ -1,65 +1,69 @@
-# 👋 Hi, I'm John Philji
+<a href="https://johnphilji.github.io">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/piano-still.webp">
+    <img src="assets/piano.webp" width="100%" alt="John Philji. Computer engineering student. I build AI and voice apps. Behind the words, a 3D piano plays Ode to Joy and every note throws up a beam of coloured light.">
+  </picture>
+</a>
 
-Engineering Student at Fr. Conceicao Rodrigues College of Engineering (FR.CRCE) | Full-Stack Developer | Flutter Developer | Builder
+<p align="center">
+  <b><a href="https://johnphilji.github.io">Play this piano</a></b> &nbsp;·&nbsp;
+  <a href="https://johnphilji.github.io/resume.html">Résumé</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/john-philji">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:johnphilji@gmail.com">Email</a>
+</p>
 
-I enjoy building technology that solves real-world problems through software, AI, and embedded systems.
+I'm a third-year computer engineering student at Fr. Conceicao Rodrigues College of Engineering, Mumbai, and captain of the CRCE Rocket Team. I like hackathons because they force a decision: what is the smallest thing that would really help someone?
 
-## 🚀 About Me
+## The one I'm proudest of
 
-- 🎓 Engineering student at FR.CRCE, Mumbai
-- 💻 Building full-stack applications with the MERN stack
-- 📱 Developing cross-platform apps using Flutter & Firebase
-- 🤖 Exploring AI-powered products and intelligent systems
-- 🔌 Working with ESP32, sensors, and embedded systems
-- 🚀 Member of the Rocket Club at FR.CRCE
-- 🎹 Trinity College London Grade 8 Keyboard Performance
-- 🏆 Active participant in hackathons and innovation challenges
+<a href="https://wispr-flow-hackathon.vercel.app"><img src="assets/projects/asha-saathi.webp" width="100%" alt="ASHA Saathi. She talks. The form fills itself. Health workers say a home visit once, in Hindi, Hinglish, English or Marathi. It works offline, and every value shows the words it came from."></a>
 
-## 🛠 Tech Stack
+A health record can't contain a guess, so it uses rules instead of an AI model, and asks when something is missing. I built it solo and took it to the Scaler × Wispr Flow finale, among the top 500 teams. It's a working prototype with demo data.
 
-**Languages:** JavaScript, Dart, Python, C++
+**[Try it](https://wispr-flow-hackathon.vercel.app)** · [Code](https://github.com/johnphilji/Wispr_flow_Hackathon)
 
-**Frontend:** React, HTML, CSS, Tailwind CSS
+## Six more keys
 
-**Backend:** Node.js, Express.js
+<p align="center">
+  <a href="https://github.com/SAnto-spec/pyroclass"><img src="assets/projects/pyroclass.webp" width="49%" alt="PyroClass: forest fire, or factory?"></a>
+  <a href="https://github.com/armaan-syed/Swarm_AI"><img src="assets/projects/swarm-ai.webp" width="49%" alt="Swarm AI: six agents that read the rulebook"></a>
+  <a href="https://secret-santa-aab95.web.app"><img src="assets/projects/secret-santa.webp" width="49%" alt="Secret Santa: a fair draw for a big family"></a>
+  <a href="https://johnphilji.github.io/Hackathon-Alert/"><img src="assets/projects/hackathon-alert.webp" width="49%" alt="Hackathon Alert: the right hackathon, before it closes"></a>
+  <a href="https://github.com/johnphilji/Sunhacks"><img src="assets/projects/autotrader-ai.webp" width="49%" alt="AutoTrader AI: trading ideas, tested in plain English"></a>
+  <a href="https://github.com/johnphilji/Responsible-AI"><img src="assets/projects/responsible-ai.webp" width="49%" alt="Responsible AI: a loan decision that explains itself"></a>
+</p>
 
-**Database:** MongoDB, Firebase
+<details>
+<summary><b>What each one does, and what it's built with</b></summary>
+<br>
 
-**Mobile:** Flutter
+| Project | What it does | Built with |
+|---|---|---|
+| **PyroClass**<br>team · [code](https://github.com/SAnto-spec/pyroclass) | Sorts NASA heat detections over India into wildfires and industrial sites, and shows its reasons | XGBoost, SHAP, FastAPI, PostGIS, React |
+| **Swarm AI**<br>team · [code](https://github.com/armaan-syed/Swarm_AI) | Watches RBI, SEBI and MCA for new circulars and reports which departments each one affects | LangChain, ChromaDB, FastAPI, Next.js |
+| **Secret Santa**<br>solo · [open](https://secret-santa-aab95.web.app) · [code](https://github.com/johnphilji/Secret-Santa) | Cousins join on their phones, the host shakes a snow globe, and only you see your match | JavaScript, Firebase |
+| **Hackathon Alert**<br>solo · [open](https://johnphilji.github.io/Hackathon-Alert/) · [code](https://github.com/johnphilji/Hackathon-Alert) | Ranks hackathons by what you build and where you live, and drafts your application | JavaScript, GitHub Actions |
+| **AutoTrader AI**<br>hackathon · [code](https://github.com/johnphilji/Sunhacks) | Turns a strategy typed as a sentence into rules, and tests it on past market data | Python, FastAPI, Gemini |
+| **Responsible AI**<br>[code](https://github.com/johnphilji/Responsible-AI) | Runs one loan application through a black box and a readable scorecard, then checks for bias | Python, FastAPI, scikit-learn, Gemini |
 
-**Tools:** Git, GitHub, VS Code, Postman
+Away from the browser: **Rocket Telemetry**, an ESP32 reading motion and pressure sensors for the Rocket Team, and **DriveGuard**, a driver safety and vehicle security system presented at the Mumbai University Incubation Center.
 
-## 🌟 Featured Projects
+</details>
 
-### 🚗 DriveGuard
-Driver safety and vehicle security system that combines biometric authentication, intelligent monitoring, and secure vehicle access.
+## My year on GitHub, as sheet music
 
-- Presented at the Mumbai University Incubation Center
-- Focused on reducing unauthorized vehicle access
-- Built to improve road safety through technology
+<img src="assets/piano-roll.svg" width="100%" alt="A piano roll of my GitHub contributions over the last year. Each column is a week, each row a day.">
 
-### 🎨 Artisan Empowerment Platform
-A platform connecting artisans, learners, designers, and customers through mentorship, collaboration, and skill-sharing opportunities.
+Monday is C, Sunday is B, and busier days play louder. It redraws itself every day with [one small script](tools/piano-roll.mjs).
 
-### 🚀 Rocket Telemetry System
-ESP32-based telemetry and sensor integration project involving MPU6050, BMP180, and real-time environmental monitoring for Rocket Club applications.
+## Milestones
 
-### 🤖 AI Projects
-Exploring practical AI applications, intelligent assistants, computer vision systems, and productivity-focused tools.
+- **2026** · Published *A Review and Conceptual Architecture for Responsible Artificial Intelligence* in IJERT
+- **April 2026** · 5th at SunHacks 2K26, a national agentic AI hackathon in Nashik
+- **Before all this** · All eight grades of Keyboard, Trinity College London
 
-## 🎯 Current Focus
+**I work with** Python, TypeScript, JavaScript, C++, Dart and SQL · React, Next.js, Node.js, FastAPI and Flutter · LangChain, RAG, Gemini and scikit-learn · PostgreSQL, Supabase and Firebase · ESP32
 
-- Building scalable web and mobile applications
-- Exploring AI and cloud technologies
-- Contributing to open-source projects
-- Participating in hackathons and innovation challenges
-- Creating technology with real-world impact
+## The seventh note
 
-## 🎹 Beyond Tech
-
-I have completed all 8 grades in Keyboard Performance from Trinity College London. Music has taught me creativity, discipline, and attention to detail—qualities that influence the way I approach engineering and product development.
-
-## 📫 Connect With Me
-
-- GitHub: [github.com/johnphilji](https://github.com/johnphilji)
-- LinkedIn: www.linkedin.com/in/john-philji
+Play B and your ear waits for the note after it. That key is for whatever I build next, and it could be with you: **[johnphilji@gmail.com](mailto:johnphilji@gmail.com)**
